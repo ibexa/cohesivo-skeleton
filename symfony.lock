@@ -1,0 +1,1260 @@
+{
+    "api-platform/core": {
+        "version": "5.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "4.2",
+            "ref": "da63f57e40a0eb398f3654091c97ac2008128d16"
+        },
+        "files": [
+            "config/packages/api_platform.yaml",
+            "config/routes/api_platform.yaml"
+        ]
+    },
+    "babdev/pagerfanta-bundle": {
+        "version": "v4.8.0"
+    },
+    "doctrine/annotations": {
+        "version": "2.0",
+        "recipe": {
+            "repo": "github.com/symfony/recipes",
+            "branch": "main",
+            "version": "1.10",
+            "ref": "64d8583af5ea57b7afa4aba4b159907f3a148b05"
+        }
+    },
+    "doctrine/deprecations": {
+        "version": "1.2",
+        "recipe": {
+            "repo": "github.com/symfony/recipes",
+            "branch": "main",
+            "version": "1.0",
+            "ref": "fdd756167454623e21f1d769c5b814b243782a67"
+        }
+    },
+    "doctrine/doctrine-bundle": {
+        "version": "3.4",
+        "recipe": {
+            "repo": "github.com/symfony/recipes",
+            "branch": "main",
+            "version": "3.0",
+            "ref": "7d10295408f32426bffd6e99c75c2cb0a7b823f2"
+        },
+        "files": [
+            "config/packages/doctrine.yaml",
+            "src/Entity/.gitignore",
+            "src/Repository/.gitignore"
+        ]
+    },
+    "doctrine/doctrine-migrations-bundle": {
+        "version": "3.7",
+        "recipe": {
+            "repo": "github.com/symfony/recipes",
+            "branch": "main",
+            "version": "3.1",
+            "ref": "1d01ec03c6ecbd67c3375c5478c9a423ae5d6a33"
+        },
+        "files": [
+            "config/packages/doctrine_migrations.yaml",
+            "migrations/.gitignore"
+        ]
+    },
+    "friendsofsymfony/http-cache-bundle": {
+        "version": "3.4.1"
+    },
+    "friendsofsymfony/jsrouting-bundle": {
+        "version": "3.6",
+        "recipe": {
+            "repo": "github.com/symfony/recipes-contrib",
+            "branch": "main",
+            "version": "3.0",
+            "ref": "03986bbad9dcc3e367036a6b4f48ec469a4b1bf4"
+        },
+        "files": [
+            "config/routes/fos_js_routing.yaml"
+        ]
+    },
+    "gregwar/captcha-bundle": {
+        "version": "v2.5.0"
+    },
+    "ibexa/activity-log": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "56f8bf5617c66d19d3eec53dfb685d2f61d96c5f"
+        },
+        "files": [
+            "config/routes/ibexa_activity_log.yaml"
+        ]
+    },
+    "ibexa/admin-ui": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "1db5932509f1ec14e683bbf35a56a6f2df07d3b8"
+        },
+        "files": [
+            "config/routes/ibexa_admin_ui.yaml"
+        ]
+    },
+    "ibexa/admin-ui-assets": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "31e5d3c0163c00c839e0a221c3b0478eeaf75dde"
+        }
+    },
+    "ibexa/admin-ui-extras": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "2b902e1d9bd020bc21a013d3519fb3e255e24c61"
+        }
+    },
+    "ibexa/api-platform": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "6f06ffc448ad7d033ad1103bca32d427a7ad569d"
+        }
+    },
+    "ibexa/calendar": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "ea636cbabe51ff422d6b920dafb4dca136d3e857"
+        },
+        "files": [
+            "config/routes/ibexa_calendar.yaml"
+        ]
+    },
+    "ibexa/cohesivo": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "9884fc76aabde72a84b14b843e4ac56e53b531a3"
+        },
+        "files": [
+            "config/packages/cache_pool/cache.memcached.yaml",
+            "config/packages/cache_pool/cache.redis.yaml",
+            "config/packages/cache_pool/cache.tagaware.filesystem.yaml",
+            "config/packages/csrf.yaml",
+            "config/packages/dfs/dfs.yaml",
+            "config/packages/graphql.yaml",
+            "config/packages/ibexa.yaml",
+            "config/packages/ibexa_admin_ui.yaml",
+            "config/packages/ibexa_assets.yaml",
+            "config/packages/ibexa_jms_translation.yaml",
+            "config/packages/ibexa_share.yaml",
+            "config/packages/ibexa_site_context.yaml",
+            "config/packages/ibexa_welcome_page.yaml",
+            "config/packages/lexik_jwt_authentication.yaml",
+            "config/packages/mailer.yaml",
+            "config/packages/security.yaml",
+            "config/routes/graphql.yaml",
+            "config/routes/ibexa.yaml",
+            "package.json",
+            "tsconfig.json",
+            "webpack.config.js",
+            "templates/themes/standard/full/welcome_page.html.twig",
+            "templates/themes/standard/pagelayout.html.twig",
+            "translations/ibexa_welcome_page.en.xlf",
+            "assets/images/welcome/card-art.webp",
+            "assets/images/welcome/cohesivo-logo.svg",
+            "assets/images/welcome/help-art.webp",
+            "assets/images/welcome/hero-art.webp",
+            "assets/images/welcome/infra-art.webp",
+            "assets/js/react.blocks.js",
+            "assets/scss/_fonts.scss",
+            "assets/scss/_help.scss",
+            "assets/scss/_hero.scss",
+            "assets/scss/_infra.scss",
+            "assets/scss/_main.scss",
+            "assets/scss/_resources.scss",
+            "assets/scss/variables.scss",
+            "assets/scss/welcome-page.scss"
+        ]
+    },
+    "ibexa/collaboration": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "5064f6c91f9a5f7f0416ae923ba8790006c82b04"
+        },
+        "files": [
+            "config/routes/ibexa_collaboration.yaml"
+        ]
+    },
+    "ibexa/connect": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "75bbd44c7a581f91531be95c67362236efb38ebd"
+        },
+        "files": [
+            "config/packages/ibexa_connect.yaml"
+        ]
+    },
+    "ibexa/connector-ai": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "f41ec3ac64e58633144b060d617e774eb5670e13"
+        },
+        "files": [
+            "config/routes/ibexa_connector_ai.yaml"
+        ]
+    },
+    "ibexa/connector-dam": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "9c309774fb7c163c7ee256cc335352d52b09d8a3"
+        },
+        "files": [
+            "config/routes/ibexa_connector_dam.yaml"
+        ]
+    },
+    "ibexa/connector-openai": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "5047e77ce50e768e971848f4235a163db5320f82"
+        }
+    },
+    "ibexa/content-forms": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "7d95a83ff797b51f7471ff14e580b0d44c2c23b4"
+        },
+        "files": [
+            "config/routes/ibexa_content_forms.yaml"
+        ]
+    },
+    "ibexa/content-tree": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "609a519143f0c34abec14bf940a37ad73aa129f1"
+        }
+    },
+    "ibexa/core": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "87579bf15cb1efe2b61686ff7ec78c0e08be2246"
+        }
+    },
+    "ibexa/core-persistence": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "8a7b37bb159a7710fe67fe4c91ef4ccb2ffe9929"
+        }
+    },
+    "ibexa/core-search": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "356231e73ccc80ca567510f16c7dc71c1d65328d"
+        }
+    },
+    "ibexa/corporate-account": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "ca7f1cfe4871d2efdef911cb5d7914385b51cf1d"
+        },
+        "files": [
+            "config/routes/ibexa_corporate_account.yaml"
+        ]
+    },
+    "ibexa/cron": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "7909ce43b6af1f3c03c1849444ba8fc13f22b473"
+        }
+    },
+    "ibexa/dashboard": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "a5a8ab79bd22cb777b7fe2723c8f89b87f6941ab"
+        },
+        "files": [
+            "config/routes/ibexa_dashboard.yaml"
+        ]
+    },
+    "ibexa/data-intelligence-layer": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "e5c3f7640114176a372a4bfd61079386c0bd51b0"
+        },
+        "files": [
+            "config/packages/ibexa_data_intelligence_layer.yaml"
+        ]
+    },
+    "ibexa/design-engine": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "e57cb96d3325ebaccca698f904d121d1abb02d49"
+        }
+    },
+    "ibexa/design-system-twig": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "a073b5962b8eb460acd3985872810378802c95e8"
+        }
+    },
+    "ibexa/doctrine-migrations": {
+        "version": "v6.0.0"
+    },
+    "ibexa/doctrine-schema": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "aa01b52dbabb3983a2d21299e4134a140e3de1c5"
+        },
+        "files": [
+            "config/packages/ibexa_doctrine_schema.yaml"
+        ]
+    },
+    "ibexa/elasticsearch": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "ff8a631681cdf31e22394fb0b97fbb8fc17cd796"
+        },
+        "files": [
+            "config/packages/ibexa_elasticsearch.yaml"
+        ]
+    },
+    "ibexa/fastly": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "28fa83cbc97e8df13213f23c4cd47ef0e4655dbe"
+        },
+        "files": [
+            "config/packages/ibexa_fastly.yaml"
+        ]
+    },
+    "ibexa/featured": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "fad14c111cc3942b610d0aaec106fd6678531ef4"
+        },
+        "files": [
+            "config/routes/ibexa_featured.yaml"
+        ]
+    },
+    "ibexa/fieldtype-address": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "915fe3f9cc33e41cec0b978241eb8782d14ac25d"
+        },
+        "files": [
+            "config/routes/ibexa_fieldtype_address.yaml"
+        ]
+    },
+    "ibexa/fieldtype-matrix": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "fe12f39135e8faed4ec577eda31383d66b243817"
+        }
+    },
+    "ibexa/fieldtype-page": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "c419d30684a05c40710e93b36b77d474f4ce469e"
+        },
+        "files": [
+            "config/routes/ibexa_fieldtype_page.yaml"
+        ]
+    },
+    "ibexa/fieldtype-query": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "34bd685a4d9b08f319530b4a048af7945c062bcf"
+        },
+        "files": [
+            "config/routes/ibexa_fieldtype_query.yaml"
+        ]
+    },
+    "ibexa/fieldtype-richtext": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "07afdc025db7cfb25097e6b8dc0d906f104bdb61"
+        },
+        "files": [
+            "config/packages/ibexa_richtext.yaml"
+        ]
+    },
+    "ibexa/form-builder": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "485988bd8e7c1b1ca927bf75d5a4cdd6ca26c52b"
+        },
+        "files": [
+            "config/packages/ibexa_form_builder.yaml",
+            "config/routes/ibexa_form_builder.yaml"
+        ]
+    },
+    "ibexa/graphql": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "ba056185a45ad2af3bd926e3cde9dfeb9e426c66"
+        }
+    },
+    "ibexa/headless-assets": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "a7cc957526bd3753d5c7d3c64109d1299c25c467"
+        }
+    },
+    "ibexa/http-cache": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "c1d7a18f75845e4e94cd5c7332762d70291994c8"
+        },
+        "files": [
+            "config/packages/ibexa_http_cache.yaml",
+            "config/routes/ibexa_http_cache.yaml"
+        ]
+    },
+    "ibexa/image-editor": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "9dbd9bcb3579fb4fa5453c7dded7b3ad3a82c7a9"
+        },
+        "files": [
+            "config/routes/ibexa_image_editor.yaml"
+        ]
+    },
+    "ibexa/image-picker": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "c09fb30e55deb5ee521bde546e9aaec54d6f8ede"
+        }
+    },
+    "ibexa/installer": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "54181cf8981382486f68ac8eff726d8c07da54c6"
+        }
+    },
+    "ibexa/integrated-help": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "640301bb0d62506826acb3b21b6a772eccdfc534"
+        },
+        "files": [
+            "config/routes/ibexa_integrated_help.yaml"
+        ]
+    },
+    "ibexa/jms-translation-bundle": {
+        "version": "3.0.0"
+    },
+    "ibexa/mcp": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "dd36cd2f36ece68b1b43b968cb2739842905abb3"
+        },
+        "files": [
+            "config/routes/ibexa_mcp.yaml"
+        ]
+    },
+    "ibexa/measurement": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "293eedee93b290b5be81406934de95ad7b3fe7a1"
+        }
+    },
+    "ibexa/messenger": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "566cea829c09f6c6277a408512ec289c53ee8ebc"
+        }
+    },
+    "ibexa/migrations": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "716e54cf8f618f2eb71b10f56308f8b16aadcb3d"
+        }
+    },
+    "ibexa/notifications": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "13e8617d5c22dad0410c6b870f224c3f18d23c19"
+        }
+    },
+    "ibexa/oauth2-client": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "1816266bc1cc0a25330c538621b0754d0fb00c15"
+        },
+        "files": [
+            "config/routes/ibexa_oauth2_client.yaml"
+        ]
+    },
+    "ibexa/page-builder": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "fb71c951a51adddb447c0772ff26fa70d2bb5285"
+        },
+        "files": [
+            "config/packages/ibexa_page_builder.yaml",
+            "config/routes/ibexa_page_builder.yaml"
+        ]
+    },
+    "ibexa/permissions": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "a3f0fa45e409b9f13d3c6b41fd7ea4e18bd2e8e3"
+        }
+    },
+    "ibexa/product-catalog": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "4158902f8dc7d0c8f9e59437d76464bea17d1500"
+        },
+        "files": [
+            "config/packages/ibexa_product_catalog.yaml",
+            "config/routes/ibexa_product_catalog.yaml"
+        ]
+    },
+    "ibexa/product-catalog-date-time-attribute": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "facb701f18d3eb345aa4bb810425890c073d8ea7"
+        },
+        "files": []
+    },
+    "ibexa/product-catalog-symbol-attribute": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "70461e059685a964beb4750f8653a3dbb2329697"
+        },
+        "files": [
+            "config/packages/ibexa_product_catalog_symbol_attribute.yaml"
+        ]
+    },
+    "ibexa/rest": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "9654011707d21c31816ceef9ad1dff4662151b57"
+        },
+        "files": [
+            "config/routes/ibexa_rest.yaml"
+        ]
+    },
+    "ibexa/scheduler": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "7cd78b808089a5acc1595ff6adc5acf0408fc14f"
+        },
+        "files": [
+            "config/routes/ibexa_scheduler.yaml"
+        ]
+    },
+    "ibexa/search": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "0f7b0d16116e3a339c46b099dee6c2383ed153cd"
+        },
+        "files": [
+            "config/routes/ibexa_search.yaml"
+        ]
+    },
+    "ibexa/segmentation": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "0df1fa961461d981bb52377ccad2f969ecda3230"
+        },
+        "files": [
+            "config/routes/ibexa_segmentation.yaml"
+        ]
+    },
+    "ibexa/seo": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "3032a101f7d8cf3a31393676c05cca52a1c91228"
+        }
+    },
+    "ibexa/share": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "9ee4f56fde6864e2edf2a33b9e2e256da5097e42"
+        },
+        "files": [
+            "config/routes/ibexa_share.yaml"
+        ]
+    },
+    "ibexa/site-context": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "3d225e406c43ae75df400c1723c4460c40cf00c5"
+        },
+        "files": [
+            "config/routes/ibexa_site_context.yaml"
+        ]
+    },
+    "ibexa/site-factory": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "f8d075df316d677115caf66d0f55ea6618c0ef8a"
+        },
+        "files": [
+            "config/packages/ibexa_site_factory.yaml",
+            "config/routes/ibexa_site_factory.yaml"
+        ]
+    },
+    "ibexa/solr": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "bd9359b6ced75f2abb0b0e2f40854bdcee66766f"
+        },
+        "files": [
+            "config/packages/ibexa_solr.yaml"
+        ]
+    },
+    "ibexa/standard-design": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "94307e2df3dba1ce5ad705c8c0e74292418a0081"
+        }
+    },
+    "ibexa/system-info": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "99ad460995dcb5e09c8d34beebd5984d980092c0"
+        },
+        "files": [
+            "config/routes/ibexa_system_info.yaml"
+        ]
+    },
+    "ibexa/taxonomy": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "3c907f048d74175751a0571749b40c0399ee8669"
+        },
+        "files": [
+            "config/packages/ibexa_taxonomy.yaml",
+            "config/routes/ibexa_taxonomy.yaml"
+        ]
+    },
+    "ibexa/translations": {
+        "version": "v6.0.0"
+    },
+    "ibexa/translations-management": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "5078a672717274b9ad6b791632c15233dcead6e2"
+        },
+        "files": [
+            "config/routes/ibexa_translations_management.yaml"
+        ]
+    },
+    "ibexa/tree-builder": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "dab0227071366b9fa339992a6f4c47d9e30730fa"
+        }
+    },
+    "ibexa/twig-components": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "18a70b49db390986f80f89237cfc36b22b85d726"
+        },
+        "files": [
+            "config/packages/ibexa_twig_components.yaml"
+        ]
+    },
+    "ibexa/user": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "f24b0afd616a41d07080ec478e8f0dbe652dbd60"
+        },
+        "files": [
+            "config/routes/ibexa_user.yaml"
+        ]
+    },
+    "ibexa/version-comparison": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "1b2de1a2958aa25324bc1fd7fb550d721186aa0c"
+        },
+        "files": [
+            "config/routes/ibexa_version_comparison.yaml"
+        ]
+    },
+    "ibexa/webhooks": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "e71b6495b73993cbd42d55842f2f1b2c58c607e0"
+        },
+        "files": [
+            "config/packages/ibexa_webhooks.yaml",
+            "config/routes/ibexa_webhooks.yaml"
+        ]
+    },
+    "ibexa/workflow": {
+        "version": "6.0",
+        "recipe": {
+            "repo": "github.com/ibexa/recipes",
+            "branch": "master",
+            "version": "6.0",
+            "ref": "53fd8dfab4385974222f5b9ec049fac47a1c69f6"
+        },
+        "files": [
+            "config/routes/ibexa_workflow.yaml"
+        ]
+    },
+    "knplabs/knp-menu-bundle": {
+        "version": "v3.8.0"
+    },
+    "knpuniversity/oauth2-client-bundle": {
+        "version": "2.20",
+        "recipe": {
+            "repo": "github.com/symfony/recipes-contrib",
+            "branch": "main",
+            "version": "1.20",
+            "ref": "1ff300d8c030f55c99219cc55050b97a695af3f6"
+        },
+        "files": [
+            "config/packages/knpu_oauth2_client.yaml"
+        ]
+    },
+    "lexik/jwt-authentication-bundle": {
+        "version": "3.2",
+        "recipe": {
+            "repo": "github.com/symfony/recipes",
+            "branch": "main",
+            "version": "2.5",
+            "ref": "e9481b233a11ef7e15fe055a2b21fd3ac1aa2bb7"
+        },
+        "files": [
+            "config/packages/lexik_jwt_authentication.yaml"
+        ]
+    },
+    "liip/imagine-bundle": {
+        "version": "2.19",
+        "recipe": {
+            "repo": "github.com/symfony/recipes-contrib",
+            "branch": "main",
+            "version": "1.8",
+            "ref": "d1227d002b70d1a1f941d91845fcd7ac7fbfc929"
+        },
+        "files": [
+            "config/packages/liip_imagine.yaml",
+            "config/routes/liip_imagine.yaml"
+        ]
+    },
+    "nelmio/cors-bundle": {
+        "version": "2.6",
+        "recipe": {
+            "repo": "github.com/symfony/recipes",
+            "branch": "main",
+            "version": "1.5",
+            "ref": "6bea22e6c564fba3a1391615cada1437d0bde39c"
+        },
+        "files": [
+            "config/packages/nelmio_cors.yaml"
+        ]
+    },
+    "oneup/flysystem-bundle": {
+        "version": "4.14",
+        "recipe": {
+            "repo": "github.com/symfony/recipes-contrib",
+            "branch": "main",
+            "version": "4.0",
+            "ref": "3ae1b83985e89138f5443bbc2d9b8c074b497d49"
+        },
+        "files": [
+            "config/packages/oneup_flysystem.yaml"
+        ]
+    },
+    "overblog/graphql-bundle": {
+        "version": "1.10",
+        "recipe": {
+            "repo": "github.com/symfony/recipes-contrib",
+            "branch": "main",
+            "version": "0.12",
+            "ref": "b122f3bfcfc0706c617a74afa8510af4799810f6"
+        },
+        "files": [
+            "config/graphql/types/.gitignore",
+            "config/packages/graphql.yaml",
+            "config/routes/graphql.yaml"
+        ]
+    },
+    "php-http/discovery": {
+        "version": "1.21",
+        "recipe": {
+            "repo": "github.com/symfony/recipes",
+            "branch": "main",
+            "version": "1.18",
+            "ref": "f45b5dd173a27873ab19f5e3180b2f661c21de02"
+        },
+        "files": [
+            "config/packages/http_discovery.yaml"
+        ]
+    },
+    "stof/doctrine-extensions-bundle": {
+        "version": "1.15",
+        "recipe": {
+            "repo": "github.com/symfony/recipes-contrib",
+            "branch": "main",
+            "version": "1.2",
+            "ref": "e805aba9eff5372e2d149a9ff56566769e22819d"
+        },
+        "files": [
+            "config/packages/stof_doctrine_extensions.yaml"
+        ]
+    },
+    "symfony/console": {
+        "version": "8.1",
+        "recipe": {
+            "repo": "github.com/symfony/recipes",
+            "branch": "main",
+            "version": "5.3",
+            "ref": "1781ff40d8a17d87cf53f8d4cf0c8346ed2bb461"
+        },
+        "files": [
+            "bin/console"
+        ]
+    },
+    "symfony/flex": {
+        "version": "2.12",
+        "recipe": {
+            "repo": "github.com/symfony/recipes",
+            "branch": "main",
+            "version": "2.4",
+            "ref": "52e9754527a15e2b79d9a610f98185a1fe46622a"
+        },
+        "files": [
+            ".env",
+            ".env.dev"
+        ]
+    },
+    "symfony/form": {
+        "version": "8.1",
+        "recipe": {
+            "repo": "github.com/symfony/recipes",
+            "branch": "main",
+            "version": "7.2",
+            "ref": "7d86a6723f4a623f59e2bf966b6aad2fc461d36b"
+        },
+        "files": [
+            "config/packages/csrf.yaml"
+        ]
+    },
+    "symfony/framework-bundle": {
+        "version": "8.1",
+        "recipe": {
+            "repo": "github.com/symfony/recipes",
+            "branch": "main",
+            "version": "8.1",
+            "ref": "3eee55306efebbd99462341126bbd4cac7cd8ba7"
+        },
+        "files": [
+            "config/packages/cache.yaml",
+            "config/packages/framework.yaml",
+            "config/preload.php",
+            "config/routes/framework.yaml",
+            "config/services.yaml",
+            "public/index.php",
+            "src/Controller/.gitignore",
+            "src/Kernel.php",
+            ".editorconfig",
+            "AGENTS.md"
+        ]
+    },
+    "symfony/lock": {
+        "version": "8.1",
+        "recipe": {
+            "repo": "github.com/symfony/recipes",
+            "branch": "main",
+            "version": "5.2",
+            "ref": "8e937ff2b4735d110af1770f242c1107fdab4c8e"
+        },
+        "files": [
+            "config/packages/lock.yaml"
+        ]
+    },
+    "symfony/mailer": {
+        "version": "8.1",
+        "recipe": {
+            "repo": "github.com/symfony/recipes",
+            "branch": "main",
+            "version": "4.3",
+            "ref": "710cae90ab3e5d3f4a747e9ce6ae33299d7ae83b"
+        },
+        "files": [
+            "config/packages/mailer.yaml"
+        ]
+    },
+    "symfony/messenger": {
+        "version": "8.1",
+        "recipe": {
+            "repo": "github.com/symfony/recipes",
+            "branch": "main",
+            "version": "6.0",
+            "ref": "d8936e2e2230637ef97e5eecc0eea074eecae58b"
+        },
+        "files": [
+            "config/packages/messenger.yaml"
+        ]
+    },
+    "symfony/monolog-bundle": {
+        "version": "4.1",
+        "recipe": {
+            "repo": "github.com/symfony/recipes",
+            "branch": "main",
+            "version": "3.7",
+            "ref": "feb8fd9520b5694c7d0d2ba17fd4b4d33f9dd9cf"
+        },
+        "files": [
+            "config/packages/monolog.yaml"
+        ]
+    },
+    "symfony/notifier": {
+        "version": "8.1",
+        "recipe": {
+            "repo": "github.com/symfony/recipes",
+            "branch": "main",
+            "version": "5.0",
+            "ref": "b912054fd9639f5fad62493cc24439048c2fd045"
+        },
+        "files": [
+            "config/packages/notifier.yaml"
+        ]
+    },
+    "symfony/property-info": {
+        "version": "8.1",
+        "recipe": {
+            "repo": "github.com/symfony/recipes",
+            "branch": "main",
+            "version": "7.3",
+            "ref": "dae70df71978ae9226ae915ffd5fad817f5ca1f7"
+        },
+        "files": [
+            "config/packages/property_info.yaml"
+        ]
+    },
+    "symfony/routing": {
+        "version": "8.1",
+        "recipe": {
+            "repo": "github.com/symfony/recipes",
+            "branch": "main",
+            "version": "7.4",
+            "ref": "bc94c4fd86f393f3ab3947c18b830ea343e51ded"
+        },
+        "files": [
+            "config/packages/routing.yaml",
+            "config/routes.yaml"
+        ]
+    },
+    "symfony/security-bundle": {
+        "version": "8.1",
+        "recipe": {
+            "repo": "github.com/symfony/recipes",
+            "branch": "main",
+            "version": "7.4",
+            "ref": "02d47835088cd548c827e5d53b3c4b361bca3390"
+        },
+        "files": [
+            "config/packages/security.yaml",
+            "config/routes/security.yaml"
+        ]
+    },
+    "symfony/translation": {
+        "version": "8.1",
+        "recipe": {
+            "repo": "github.com/symfony/recipes",
+            "branch": "main",
+            "version": "6.3",
+            "ref": "620a1b84865ceb2ba304c8f8bf2a185fbf32a843"
+        },
+        "files": [
+            "config/packages/translation.yaml",
+            "translations/.gitignore"
+        ]
+    },
+    "symfony/twig-bundle": {
+        "version": "8.1",
+        "recipe": {
+            "repo": "github.com/symfony/recipes",
+            "branch": "main",
+            "version": "6.4",
+            "ref": "06dacf16872358cb1f2494e089070ff2d045233a"
+        },
+        "files": [
+            "config/packages/twig.yaml",
+            "templates/base.html.twig"
+        ]
+    },
+    "symfony/uid": {
+        "version": "8.1",
+        "recipe": {
+            "repo": "github.com/symfony/recipes",
+            "branch": "main",
+            "version": "7.0",
+            "ref": "0df5844274d871b37fc3816c57a768ffc60a43a5"
+        }
+    },
+    "symfony/ux-twig-component": {
+        "version": "2.36",
+        "recipe": {
+            "repo": "github.com/symfony/recipes",
+            "branch": "main",
+            "version": "2.13",
+            "ref": "f367ae2a1faf01c503de2171f1ec22567febeead"
+        },
+        "files": [
+            "config/packages/twig_component.yaml"
+        ]
+    },
+    "symfony/validator": {
+        "version": "8.1",
+        "recipe": {
+            "repo": "github.com/symfony/recipes",
+            "branch": "main",
+            "version": "7.0",
+            "ref": "8c1c4e28d26a124b0bb273f537ca8ce443472bfd"
+        },
+        "files": [
+            "config/packages/validator.yaml"
+        ]
+    },
+    "symfony/webpack-encore-bundle": {
+        "version": "2.4",
+        "recipe": {
+            "repo": "github.com/symfony/recipes",
+            "branch": "main",
+            "version": "2.2",
+            "ref": "b618bf5f17ed61f523da7153025bf58ec9502f65"
+        },
+        "files": [
+            "assets/app.js",
+            "assets/styles/app.css",
+            "config/packages/webpack_encore.yaml",
+            "package.json",
+            "webpack.config.js"
+        ]
+    },
+    "symfony/workflow": {
+        "version": "8.1",
+        "recipe": {
+            "repo": "github.com/symfony/recipes",
+            "branch": "main",
+            "version": "3.3",
+            "ref": "3b2f8ca32a07fcb00f899649053943fa3d8bbfb6"
+        },
+        "files": [
+            "config/packages/workflow.yaml"
+        ]
+    },
+    "twig/extra-bundle": {
+        "version": "v3.31.0"
+    },
+    "willdurand/js-translation-bundle": {
+        "version": "8.0",
+        "recipe": {
+            "repo": "github.com/symfony/recipes",
+            "branch": "main",
+            "version": "2.0",
+            "ref": "02b720a49f6d36b44d557e0b18e48bf09e0a8e07"
+        },
+        "files": [
+            "config/routes/js_translation.yaml"
+        ]
+    }
+}

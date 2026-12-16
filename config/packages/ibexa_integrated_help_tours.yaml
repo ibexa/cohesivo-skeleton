@@ -1,0 +1,288 @@
+# For more information about configuring product tours, see the documentation at:
+# https://doc.ibexa.co/en/5.0/administration/back_office/configure_product_tour/
+ibexa:
+    system:
+        admin_group:
+            product_tour:
+                welcome_tour:
+                    scenario_title_translation_key: 'ibexa.integrated_help.tour.welcome_tour.title'
+                    type: 'general'
+                    steps:
+                        welcome_step:
+                            step_title_translation_key: 'ibexa.integrated_help.tour.welcome_tour.welcome_step.title'
+                            background_image: 'bundles/ibexaintegratedhelp/img/tour/onboarding.png'
+                            blocks:
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.welcome_tour.welcome_step.text1'
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.welcome_tour.welcome_step.text2'
+                back_office_ui:
+                    scenario_title_translation_key: 'ibexa.integrated_help.tour.back_office_ui.title'
+                    type: 'targetable'
+                    steps:
+                        main_menu_step:
+                            step_title_translation_key: 'ibexa.integrated_help.tour.back_office_ui.main_menu_step.title'
+                            blocks:
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.back_office_ui.main_menu_step.text1'
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.back_office_ui.main_menu_step.text2'
+                            target: '.ibexa-main-menu__items-list--primary'
+                        top_bar_step:
+                            step_title_translation_key: 'ibexa.integrated_help.tour.back_office_ui.top_bar_step.title'
+                            blocks:
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.back_office_ui.top_bar_step.text1'
+                                - type: list
+                                  params:
+                                      items_translation_keys:
+                                          - 'ibexa.integrated_help.tour.back_office_ui.top_bar_step.list1'
+                                          - 'ibexa.integrated_help.tour.back_office_ui.top_bar_step.list2'
+                                - type: link
+                                  params:
+                                      url: 'https://doc.ibexa.co/projects/userguide/en/latest/getting_started/discover_ui/#top-bar'
+                                      text_translation_key: 'ibexa.integrated_help.tour.back_office_ui.top_bar_step.link'
+                            target: '.ibexa-main-header__user-menu-column'
+                        admin_panel_step:
+                            step_title_translation_key: 'ibexa.integrated_help.tour.back_office_ui.admin_panel_step.title'
+                            blocks:
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.back_office_ui.admin_panel_step.text1'
+                                - type: link
+                                  params:
+                                      url: 'https://doc.ibexa.co/projects/userguide/en/latest/persona_paths/administrator/'
+                                      text_translation_key: 'ibexa.integrated_help.tour.back_office_ui.admin_panel_step.link'
+                            target: '.ibexa-main-menu__items-list--secondary > [data-item-name="main__admin"]'
+                dashboard_details:
+                    scenario_title_translation_key: 'ibexa.integrated_help.tour.dashboard_details.title'
+                    type: 'targetable'
+                    steps:
+                        dashboard_step:
+                            step_title_translation_key: 'ibexa.integrated_help.tour.dashboard_details.dashboard_step.title'
+                            blocks:
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.dashboard_details.dashboard_step.text1'
+                                - type: link
+                                  params:
+                                      url: 'https://doc.ibexa.co/projects/userguide/en/latest/getting_started/dashboard/dashboard/'
+                                      text_translation_key: 'ibexa.integrated_help.tour.dashboard_details.dashboard_step.link'
+                            target: '.ibexa-db-zones__row.ibexa-db-zones__row--double .ibexa-db-zones__zone .ibexa-db-zones__block'
+                        quick_action_step:
+                            step_title_translation_key: 'ibexa.integrated_help.tour.dashboard_details.quick_action_step.title'
+                            blocks:
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.dashboard_details.quick_action_step.text1'
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.dashboard_details.quick_action_step.text2'
+                                - type: list
+                                  params:
+                                      items_translation_keys:
+                                          - 'ibexa.integrated_help.tour.dashboard_details.quick_action_step.list1'
+                                          - 'ibexa.integrated_help.tour.dashboard_details.quick_action_step.list2'
+                                - type: link
+                                  params:
+                                      url: 'https://doc.ibexa.co/projects/userguide/en/latest/getting_started/dashboard/dashboard/'
+                                      text_translation_key: 'ibexa.integrated_help.tour.dashboard_details.quick_action_step.link'
+                            target: '.ibexa-db-quick-actions__tiles'
+                        dashboard_customization_step:
+                            step_title_translation_key: 'ibexa.integrated_help.tour.dashboard_details.dashboard_customization_step.title'
+                            blocks:
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.dashboard_details.dashboard_customization_step.text1'
+                                - type: list
+                                  params:
+                                      items_translation_keys:
+                                          - 'ibexa.integrated_help.tour.dashboard_details.dashboard_customization_step.list1'
+                                          - 'ibexa.integrated_help.tour.dashboard_details.dashboard_customization_step.list2'
+                                - type: link
+                                  params:
+                                      url: 'https://doc.ibexa.co/projects/userguide/en/latest/getting_started/dashboard/work_with_dashboard/'
+                                      text_translation_key: 'ibexa.integrated_help.tour.dashboard_details.dashboard_customization_step.link'
+                            target: '.ibexa-db-header__more'
+                create_article:
+                    scenario_title_translation_key: 'ibexa.integrated_help.tour.create_article.title'
+                    type: 'targetable'
+                    steps:
+                        create_article_step:
+                            step_title_translation_key: 'ibexa.integrated_help.tour.create_article.create_article_step.title'
+                            blocks:
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.create_article.create_article_step.text1'
+                            target: '.ibexa-db-quick-actions__tile'
+                            interaction_mode: clickable
+                        select_location_step:
+                            step_title_translation_key: 'ibexa.integrated_help.tour.create_article.select_location_step.title'
+                            blocks:
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.create_article.select_location_step.text1'
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.create_article.select_location_step.text2'
+                            target: '.c-finder-branch__items-wrapper'
+                            interaction_mode: clickable
+                        create_button_step:
+                            step_title_translation_key: 'ibexa.integrated_help.tour.create_article.create_button_step.title'
+                            blocks:
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.create_article.create_button_step.text1'
+                            target: '.c-content-create-button__btn'
+                            interaction_mode: clickable
+                        content_type_step:
+                            step_title_translation_key: 'ibexa.integrated_help.tour.create_article.content_type_step.title'
+                            blocks:
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.create_article.content_type_step.text1'
+                                - type: link
+                                  params:
+                                      url: 'https://doc.ibexa.co/projects/userguide/en/latest/content_management/content_model/#content-types'
+                                      text_translation_key: 'ibexa.integrated_help.tour.create_article.content_type_step.link'
+                            target: '.ibexa-instant-filter__group-item'
+                            interaction_mode: clickable
+                        create_btn_step:
+                            step_title_translation_key: 'ibexa.integrated_help.tour.create_article.create_btn_step.title'
+                            blocks:
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.create_article.create_btn_step.text1'
+                            target: '.c-content-create__confirm-button'
+                            interaction_mode: clickable
+                        article_content_step:
+                            step_title_translation_key: 'ibexa.integrated_help.tour.create_article.article_content_step.title'
+                            blocks:
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.create_article.article_content_step.text1'
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.create_article.article_content_step.text2'
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.create_article.article_content_step.text3'
+                                - type: link
+                                  params:
+                                      url: 'https://doc.ibexa.co/projects/userguide/en/latest/content_management/create_edit_content_items/'
+                                      text_translation_key: 'ibexa.integrated_help.tour.create_article.article_content_step.link'
+                            target: '.ibexa-anchor-navigation-sections'
+                content_tree:
+                    scenario_title_translation_key: 'ibexa.integrated_help.tour.content_tree.title'
+                    type: 'targetable'
+                    steps:
+                        introduction_step:
+                            step_title_translation_key: 'ibexa.integrated_help.tour.content_tree.introduction_step.title'
+                            blocks:
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.content_tree.introduction_step.text1'
+                            target: '.ibexa-db-header .ibexa-page-title__title'
+                        main_menu_step:
+                            step_title_translation_key: 'ibexa.integrated_help.tour.content_tree.main_menu_step.title'
+                            blocks:
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.content_tree.main_menu_step.text1'
+                                - type: link
+                                  params:
+                                      url: 'https://doc.ibexa.co/projects/userguide/en/latest/content_management/create_edit_content_items/'
+                                      text_translation_key: 'ibexa.integrated_help.tour.content_tree.main_menu_step.link'
+                            target: '.ibexa-main-menu__items-list--primary > [data-item-name="main__content"]'
+                            interaction_mode: clickable
+                        content_structure_step:
+                            step_title_translation_key: 'ibexa.integrated_help.tour.content_tree.content_structure_step.title'
+                            blocks:
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.content_tree.content_structure_step.text1'
+                                - type: link
+                                  params:
+                                      url: 'https://doc.ibexa.co/projects/userguide/en/latest/content_management/create_edit_content_items/'
+                                      text_translation_key: 'ibexa.integrated_help.tour.content_tree.content_structure_step.link'
+                            target: '[data-item-name="main__content__content_structure"]'
+                            interaction_mode: clickable
+                        select_location_step:
+                            step_title_translation_key: 'ibexa.integrated_help.tour.content_tree.select_location_step.title'
+                            blocks:
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.content_tree.select_location_step.text1'
+                                - type: link
+                                  params:
+                                      url: 'https://doc.ibexa.co/projects/userguide/en/latest/getting_started/discover_ui/#content-tree'
+                                      text_translation_key: 'ibexa.integrated_help.tour.content_tree.select_location_step.link'
+                            target: '.c-tb-list'
+                        create_button_step:
+                            step_title_translation_key: 'ibexa.integrated_help.tour.content_tree.create_button_step.title'
+                            blocks:
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.content_tree.create_button_step.text1'
+                            target: '.ids-btn--extra-actions.ids-btn--create'
+                            interaction_mode: clickable
+                        content_type_step:
+                            step_title_translation_key: 'ibexa.integrated_help.tour.content_tree.content_type_step.title'
+                            blocks:
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.content_tree.content_type_step.text1'
+                                - type: link
+                                  params:
+                                      url: 'https://doc.ibexa.co/projects/userguide/en/latest/content_management/content_model/#content-types'
+                                      text_translation_key: 'ibexa.integrated_help.tour.content_tree.content_type_step.link'
+                            target: '.ibexa-instant-filter__group-item'
+                            interaction_mode: clickable
+                        create_content_btn_step:
+                            step_title_translation_key: 'ibexa.integrated_help.tour.content_tree.create_content_btn_step.title'
+                            blocks:
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.content_tree.create_content_btn_step.text1'
+                            target: '.ibexa-extra-actions__btn--confirm'
+                            interaction_mode: clickable
+                        article_content_step:
+                            step_title_translation_key: 'ibexa.integrated_help.tour.content_tree.article_content_step.title'
+                            blocks:
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.content_tree.article_content_step.text1'
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.content_tree.article_content_step.text2'
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.content_tree.article_content_step.text3'
+                                - type: link
+                                  params:
+                                      url: 'https://doc.ibexa.co/projects/userguide/en/latest/content_management/create_edit_content_items/'
+                                      text_translation_key: 'ibexa.integrated_help.tour.content_tree.article_content_step.link'
+                            target: '.ibexa-anchor-navigation-sections'
+                        publish_content_step:
+                            step_title_translation_key: 'ibexa.integrated_help.tour.content_tree.publish_content_step.title'
+                            blocks:
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.content_tree.publish_content_step.text1'
+                                - type: text
+                                  params:
+                                      text_translation_key: 'ibexa.integrated_help.tour.content_tree.publish_content_step.text2'
+                                - type: link
+                                  params:
+                                      url: 'https://doc.ibexa.co/projects/userguide/en/latest/persona_paths/publish_content/'
+                                      text_translation_key: 'ibexa.integrated_help.tour.content_tree.publish_content_step.link1'
+                                - type: link
+                                  params:
+                                      url: 'https://doc.ibexa.co/projects/userguide/en/latest/content_management/workflow_management/editorial_workflow/'
+                                      text_translation_key: 'ibexa.integrated_help.tour.content_tree.publish_content_step.link2'
+                            target: '.ibexa-edit-header__container--context-actions .ibexa-context-menu'
