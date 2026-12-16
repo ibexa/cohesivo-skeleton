@@ -1,0 +1,24 @@
+name: Call Create Release for tag Workflow
+
+# A tag here doesn't contain .github, so pushing it can't start this workflow.
+# Release Skeleton (Cohesivo) in ibexa/release-maker starts it after pushing the tag.
+on:
+    workflow_dispatch:
+        inputs:
+            tag:
+                description: 'Existing tag to create the release for (e.g. v6.0.0)'
+                required: true
+                type: string
+
+jobs:
+    create_release_for_tag:
+        uses: ibexa/gh-workflows/.github/workflows/release.yml@main
+        with:
+            tag: ${{ inputs.tag }}
+            # no full release here yet: the changelog compares with the latest release of the predecessor
+            predecessor-repository: ibexa/experience-skeleton
+        secrets:
+            AUTOMATION_CLIENT_ID: ${{ secrets.AUTOMATION_CLIENT_ID }}
+            AUTOMATION_CLIENT_INSTALLATION: ${{ secrets.AUTOMATION_CLIENT_INSTALLATION }}
+            AUTOMATION_CLIENT_SECRET: ${{ secrets.AUTOMATION_CLIENT_SECRET }}
+            JIRA_TOKEN: ${{ secrets.JIRA_TOKEN }}
