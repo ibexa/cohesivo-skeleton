@@ -1,4 +1,5 @@
 name: Browser tests
+run-name: Browser tests of ${{ inputs.tag }}
 
 # A tag here doesn't contain .github, so pushing it can't start this workflow.
 # Release Skeleton (Cohesivo) in ibexa/release-maker starts it after pushing the tag.
@@ -15,8 +16,14 @@ permissions: {}
 
 jobs:
     trigger-browser-tests:
-        name: Browser tests
+        name: ${{ matrix.repository }} ${{ inputs.tag }}
         runs-on: ubuntu-26.04
+        strategy:
+            fail-fast: false
+            matrix:
+                repository:
+                    - ibexa/cohesivo
+                    - ibexa/cohesivo-commerce-sdk
         steps:
             -   name: Generate token
                 id: generate_token
@@ -29,6 +36,7 @@ jobs:
             -   name: Trigger browser tests
                 env:
                     GH_TOKEN: ${{ steps.generate_token.outputs.token }}
+                    REPOSITORY: ${{ matrix.repository }}
                     TAG: ${{ inputs.tag }}
                 run: |
-                    gh workflow run browser-tests.yaml --repo ibexa/cohesivo --ref "$TAG" --field send-success-notification=true
+                    gh workflow run browser-tests.yaml --repo "$REPOSITORY" --ref "$TAG" --field send-success-notification=true
